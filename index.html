@@ -107,3 +107,8 @@ makeTabs();render();
 </script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>
 </body>
 </html>
+<script>
+const icons={"تسجيل حضور":"📝","عرض التقارير":"📊","التقارير":"📊","المصروفات":"💰","الإعدادات":"⚙️","اعدادات":"⚙️","تصدير":"📤","طباعة":"🖨️","حفظ":"💾","بحث":"🔍","إضافة":"➕","اضافة":"➕","حذف":"🗑️","تعديل":"✏️","رجوع":"↩️","إغلاق":"✖️","تحميل":"⬇️","مشاركة":"🔗","نسخ":"📋","حضور":"✅","غياب":"❌","إجمالي":"🧮","يومية":"📅","أسبوعي":"🗓️","شهري":"📆"};
+function addIcons(){document.querySelectorAll("button,a").forEach(el=>{if(el.dataset.iconDone)return;const t=el.textContent.trim();for(const k in icons){if(t.includes(k)){el.textContent=icons[k]+" "+t;el.dataset.iconDone="1";break;}}});}
+addIcons();setInterval(addIcons,1000);
+</script>
