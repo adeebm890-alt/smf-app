@@ -9,14 +9,8 @@
   "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "IMG-20261219-WA8498.jpg",
+      "src": "IMG-20261219-WA8223.jpg",
       "sizes": "512x512",
-      "type": "image/jpeg",
-      "purpose": "any"
-    },
-    {
-      "src": "IMG-20261219-WA8498.jpg",
-      "sizes": "192x192",
       "type": "image/jpeg",
       "purpose": "any"
     }
