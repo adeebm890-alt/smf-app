@@ -104,6 +104,6 @@ function delItem(id){
 if(confirm("حذف؟")){db[current]=db[current].filter(x=>x.id!==id);save();render()}
 }
 makeTabs();render();
-</script>
+</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>
 </body>
 </html>
